@@ -22,7 +22,6 @@ An event-driven simulation engine that orchestrates four LLM stakeholder agents 
 
 | Project | Stack | Description |
 |---|---|---|
-| [Footprint](https://github.com/kevin-ayalaaragon/footprint) | FastAPI, Next.js, AWS, PostgreSQL | Soccer analytics platform processing GPX files from Strava |
 | [XR Mind](https://xr-mind.vercel.app) | Three.js, React, WebXR | Pepper's Ghost holographic display platform with 7 interactive 3D scenes |
 | [Cooked](https://cooked-app-4kof.onrender.com) | Django, PostgreSQL, Render | Social recipe platform with follower networks and trending feeds |
 | [Acatenango Itinerary](https://acatenango-itinerary.onrender.com) | Django, Leaflet.js, Open-Meteo API | Live travel itinerary app with real-time weather integration |
