@@ -1,57 +1,68 @@
-### Hola! I'm Kevin Alejandro Ayala Aragon 👋
+# Hi, I'm Kevin Alejandro Ayala Aragon 👋
 
-- 🔭 I’m currently working on using Python to develop on AWS
-- 🌱 I’m currently learning AWS Development
-- 👯 I’m looking to collaborate on anything python or javascipt 
-- 🥅 2022 Goals: Contribute more to Open Source projects
-- 💬 Ask me about technology consulting and low code no code digital platforms 
-- 📫 How to reach me: kayalaaragon@gmail.com
-- ⚡ Fun fact: I love soccer 
+**Technical Program Manager** with 8+ years delivering large-scale, cross-functional engineering programs in regulated, high-transaction environments. I specialize in building order out of complexity — driving end-to-end program delivery across distributed engineering teams, aligning executive stakeholders, and building the TPM function infrastructure that makes delivery repeatable and scalable.
 
-<!--
-**kevin-ayalaaragon/kevin-ayalaaragon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently targeting **Senior/Staff TPM roles** at fintech, AI, and cloud platform companies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm Working On
 
-### Connect with me:
+**[ProgramDynamics: Agentic Project Simulation Engine](https://github.com/kevin-ayalaaragon/agentic-project-simulator)**
+An event-driven simulation engine that orchestrates four LLM stakeholder agents (PM, Engineering Lead, Security, FinOps) through gated program lifecycle reviews. Built to stress-test project plans against role-scoped concerns and evaluate AI-assisted decision-making with deterministic precision and recall metrics.
 
-[<img align="left" alt="KevinAyalaAragon | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="KevinAyalaAragon | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+- Multi-agent architecture using the Anthropic API
+- 10-scenario fintech-domain evaluation harness with seeded ground-truth defects
+- V1 baseline: 0.93 detection recall across 40 agent responses
+- Per-call telemetry: tokens, latency, cost — averaging $0.08/scenario
 
-<br />
+---
 
-### Languages and Tools:
+## 🚀 Live Projects
 
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][webdevplaylist]
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />][webdevplaylist]
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />][cssplaylist]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][jsplaylist]
-[<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />][reactplaylist]
-[<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />][webdevplaylist]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][webdevplaylist]
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][webdevplaylist]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][webdevplaylist]
-[<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />][webdevplaylist]
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />][webdevplaylist]
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][webdevplaylist]
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />][webdevplaylist]
+| Project | Stack | Description |
+|---|---|---|
+| [Footprint](https://github.com/kevin-ayalaaragon/footprint) | FastAPI, Next.js, AWS, PostgreSQL | Soccer analytics platform processing GPX files from Strava |
+| [XR Mind](https://xr-mind.vercel.app) | Three.js, React, WebXR | Pepper's Ghost holographic display platform with 7 interactive 3D scenes |
+| [Cooked](https://cooked-app-4kof.onrender.com) | Django, PostgreSQL, Render | Social recipe platform with follower networks and trending feeds |
+| [Acatenango Itinerary](https://acatenango-itinerary.onrender.com) | Django, Leaflet.js, Open-Meteo API | Live travel itinerary app with real-time weather integration |
 
-<br />
-<br />
+---
 
-[instagram]: https://www.instagram.com/kvn.jandro/
-[linkedin]: https://linkedin.com/in/kevin-ayala-aragon/
-[webdevplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrAJ0WbEsFA9W3I1W-g_BTsbt
-[jsplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrALRJKu7wfXby3MKeflhTu6B
-[cssplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrALSdvZuEh6gqQdmDoDIoqz4
-[reactplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrAK4TdffpxKY3QGyHCpxFcQ0
+## 🛠 Skills & Technologies
+
+**Program Management:** Agile/Scrum, SAFe, CI/CD, Dependency Mapping, Risk Mitigation, SDLC, Stakeholder Alignment, Kaizen
+
+**Languages:** Python, JavaScript, SQL, HTML, CSS, Java, C++
+
+**Frameworks & Tools:** React, Django, FastAPI, REST APIs, WebSockets, Git, Confluence, Jira
+
+**Cloud & Platforms:** AWS, GCP, Render
+
+**Certifications:** Google Project Management Professional Certificate, ICAgile
+
+---
+
+## 📈 Background
+
+- **Booz Allen Hamilton** — Lead Software Engineer / Technical Program Manager (2021–Present)
+  Managing cross-functional delivery for a distributed transaction platform processing 161M+ annual transactions across 4 program teams
+
+- **Accenture** — Senior Developer / Technical Program Manager & Deputy Team Lead (2019–2021)
+  Orchestrated sprint planning, risk management, and cross-functional alignment for a 10+ person engineering team
+
+- **Altec Industries** — Application Engineer / Project Manager (2018–2019)
+  End-to-end product lifecycle ownership for Fortune 500 clients with 100% on-time deployment
+
+- **B.S. Mechanical Engineering** — Virginia Tech, 2017
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kevin--ayala--aragon-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/kevin-ayala-aragon)
+[![Email](https://img.shields.io/badge/Email-kayalaaragon@gmail.com-D14836?style=flat&logo=gmail)](mailto:kayalaaragon@gmail.com)
+
+---
+
+*I build things to learn them. When I want to understand a new technical domain, I design and ship something real.*
