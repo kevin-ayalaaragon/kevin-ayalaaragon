@@ -1,8 +1,8 @@
 # Hi, I'm Kevin Alejandro Ayala Aragon 👋
 
-**Technical Program Manager** with 8+ years delivering large-scale, cross-functional engineering programs in regulated, high-transaction environments. I specialize in building order out of complexity — driving end-to-end program delivery across distributed engineering teams, aligning executive stakeholders, and building the TPM function infrastructure that makes delivery repeatable and scalable.
+**Technical Product Manager** with 8+ years delivering API-first developer platforms and distributed systems in regulated, high-transaction environments. I own product from discovery through launch and adoption, aligning executive stakeholders and partnering with engineering, design, and data science.
 
-Currently targeting **Senior/Staff TPM roles** at fintech, AI, and cloud platform companies.
+Currently targeting **product management roles** at AI and cloud platform companies.
 
 ---
 
@@ -44,10 +44,10 @@ An event-driven simulation engine that orchestrates four LLM stakeholder agents 
 
 ## 📈 Background
 
-- **Booz Allen Hamilton** — Lead Software Engineer / Technical Program Manager (2021–Present)
+- **Booz Allen Hamilton** — Lead Software Engineer (2021–2026)
   Managing cross-functional delivery for a distributed transaction platform processing 161M+ annual transactions across 4 program teams
 
-- **Accenture** — Senior Developer / Technical Program Manager & Deputy Team Lead (2019–2021)
+- **Accenture** — Senior Developer / Deputy Team Lead (2019–2021)
   Orchestrated sprint planning, risk management, and cross-functional alignment for a 10+ person engineering team
 
 - **Altec Industries** — Application Engineer / Project Manager (2018–2019)
